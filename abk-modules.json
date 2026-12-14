@@ -5,8 +5,8 @@
     {
       "id": "example_build_note",
       "name": "Example Build Note",
-      "version": "1.0.0",
-      "description": "Append a comment to the kernel Makefile",
+      "version": "1.1.0",
+      "description": "SDK and Linux patch examples in Documentation/",
       "kind": "module",
       "repoUrl": "https://github.com/xingguangcuican6666/ABK_module_template",
       "author": "xingguangcuican6666",
