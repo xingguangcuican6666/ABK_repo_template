@@ -1,0 +1,7 @@
+# ABK 模块目录模板
+
+使用 **Use this template** 创建公开仓库，在 main 根目录维护 abk-modules.json。默认条目指向可用的示例模块。将顶层 name 改成目录名，再把 modules 数组中每项的 repoUrl、author、id、名称、描述和版本替换为实际信息。
+
+在 ABK 的构建模块仓库管理中添加这个目录仓库的 GitHub 地址并刷新，应看到 Example Build Note。选择模块后由构建端读取对应模块仓库。请使用严格 JSON，删除或归档的条目移到索引之外。
+
+[ABK](https://github.com/xingguangcuican6666/ABK) · [开发指南](https://github.com/xingguangcuican6666/ABK/blob/codex/abk-ui-build-flow/docs/templates.md)

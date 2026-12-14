@@ -1,0 +1,24 @@
+{
+  "name": "Example ABK catalog",
+  "companionApps": [],
+  "modules": [
+    {
+      "id": "example_build_note",
+      "name": "Example Build Note",
+      "version": "1.0.0",
+      "description": "Append a comment to the kernel Makefile",
+      "kind": "module",
+      "repoUrl": "https://github.com/xingguangcuican6666/ABK_module_template",
+      "author": "xingguangcuican6666",
+      "abkSchema": 1,
+      "abkType": "feature",
+      "defaultStage": "after_patch",
+      "supportedStages": [
+        "after_patch"
+      ],
+      "recommendedStages": [
+        "after_patch"
+      ]
+    }
+  ]
+}
